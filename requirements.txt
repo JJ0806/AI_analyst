@@ -3,7 +3,4 @@ numpy
 pandas
 streamlit
 plotly
-dotenv
-os
-traceback
-io
+python-dotenv
